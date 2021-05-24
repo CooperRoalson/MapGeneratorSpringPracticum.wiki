@@ -4,6 +4,6 @@ These pages contain curated sets of settings that the developers of the program 
 
 ## Pages In This Category
 
-### [Interesting Seeds](link_tbd)
+### [Interesting Seeds](Interesting-Seeds)
 
 This is a list of seeds that contain interesting features such as a really nice generation result, or another fairly unique thing.
